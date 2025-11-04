@@ -9,9 +9,10 @@ body {
   font-family: 'Poppins', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #f0f4f8 0%, #e1e8ed 100%);
+  background: #000000;
   min-height: 100vh;
   color: #333;
+  scroll-behavior: smooth;
 }
 
 code {

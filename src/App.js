@@ -5,9 +5,28 @@ import { SiGooglemaps } from 'react-icons/si';
 
 function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-cyan-50">
+    <div className="min-h-screen bg-black">
+      {/* Navigation Bar */}
+      <nav className="fixed top-0 left-0 right-0 bg-black bg-opacity-80 backdrop-blur-md z-50">
+        <div className="max-w-6xl mx-auto px-4 py-4">
+          <div className="flex justify-center space-x-6">
+            <a href="#hero" className="text-white hover:text-blue-400 transition duration-300">Home</a>
+            <a href="#introduction" className="text-white hover:text-blue-400 transition duration-300">Introduction</a>
+            <a href="#problem" className="text-white hover:text-blue-400 transition duration-300">Problem</a>
+            <a href="#objectives" className="text-white hover:text-blue-400 transition duration-300">Objectives</a>
+            <a href="#solution" className="text-white hover:text-blue-400 transition duration-300">Solution</a>
+            <a href="#features" className="text-white hover:text-blue-400 transition duration-300">Features</a>
+            <a href="#architecture" className="text-white hover:text-blue-400 transition duration-300">Architecture</a>
+            <a href="#technology" className="text-white hover:text-blue-400 transition duration-300">Technology</a>
+            <a href="#usecases" className="text-white hover:text-blue-400 transition duration-300">Use Cases</a>
+            <a href="#team" className="text-white hover:text-blue-400 transition duration-300">Team</a>
+            <a href="#future" className="text-white hover:text-blue-400 transition duration-300">Future</a>
+          </div>
+        </div>
+      </nav>
+
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center bg-gradient-to-r from-blue-600 to-cyan-500 text-white overflow-hidden">
+      <section id="hero" className="relative h-screen flex items-center justify-center bg-gradient-to-r from-blue-600 to-cyan-500 text-white overflow-hidden">
         <div className="absolute inset-0 bg-black bg-opacity-20"></div>
         <div className="absolute inset-0">
           <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
@@ -27,15 +46,15 @@ function App() {
         >
           <h1 className="text-5xl md:text-7xl font-bold mb-4">Indoor Navigation App</h1>
           <p className="text-xl md:text-2xl mb-8">Smart Indoor Navigation for Malls, Hospitals, and Universities.</p>
-          <div className="space-x-4">
-            <button className="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">Get Started</button>
-            <button className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300">Learn More</button>
+          <div className="flex flex-col items-center space-y-4">
+            <button className="bg-black border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-gray-800 transition duration-300 shadow-lg">Get Started</button>
+            <button className="bg-black border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-gray-800 transition duration-300">Learn More</button>
           </div>
         </motion.div>
       </section>
 
       {/* Introduction Section */}
-      <section className="py-20 px-4 md:px-8">
+      <section id="introduction" className="py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial={{ opacity: 0, y: 50 }}
@@ -43,12 +62,12 @@ function App() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h2 className="text-4xl font-bold text-gray-800 mb-8">What is Indoor Navigation?</h2>
+            <h2 className="text-4xl font-bold text-white mb-8">What is Indoor Navigation?</h2>
             <div className="flex flex-col md:flex-row items-center justify-center">
               <div className="md:w-1/2 mb-8 md:mb-0 md:pr-8">
-                <p className="text-lg text-gray-600 leading-relaxed">
-                  Indoor navigation technology uses advanced sensors, GPS alternatives, and mapping algorithms to guide users within buildings. 
-                  It addresses the limitations of traditional GPS systems that struggle indoors, providing accurate, real-time directions 
+                <p className="text-lg text-white leading-relaxed">
+                  Indoor navigation technology uses advanced sensors, GPS alternatives, and mapping algorithms to guide users within buildings.
+                  It addresses the limitations of traditional GPS systems that struggle indoors, providing accurate, real-time directions
                   for complex environments like shopping malls, hospitals, and university campuses.
                 </p>
               </div>
@@ -61,13 +80,13 @@ function App() {
       </section>
 
       {/* Problem Statement */}
-      <section className="py-20 px-4 md:px-8 bg-gray-50">
+      <section id="problem" className="py-20 px-4 md:px-8 bg-black">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             The Problem
           </motion.h2>
@@ -84,10 +103,10 @@ function App() {
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300"
               >
                 <item.icon className="text-4xl text-blue-500 mb-4" />
-                <p className="text-gray-700">{item.text}</p>
+                <p className="text-white">{item.text}</p>
               </motion.div>
             ))}
           </div>
@@ -95,13 +114,13 @@ function App() {
       </section>
 
       {/* Objectives */}
-      <section className="py-20 px-4 md:px-8">
+      <section id="objectives" className="py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             Our Objectives
           </motion.h2>
@@ -117,11 +136,11 @@ function App() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center backdrop-blur-sm bg-opacity-80"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center backdrop-blur-sm bg-opacity-80"
               >
                 <item.icon className="text-5xl text-blue-500 mb-4 mx-auto" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{item.title}</h3>
-                <p className="text-gray-600">{item.desc}</p>
+                <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
+                <p className="text-white">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -129,7 +148,7 @@ function App() {
       </section>
 
       {/* Proposed Solution */}
-      <section className="py-20 px-4 md:px-8 bg-gradient-to-r from-blue-100 to-cyan-100">
+      <section id="solution" className="py-20 px-4 md:px-8 bg-gradient-to-r from-blue-100 to-cyan-100">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial={{ opacity: 0, y: 50 }}
@@ -137,15 +156,15 @@ function App() {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <h2 className="text-4xl font-bold text-gray-800 mb-8">Our Solution</h2>
-            <p className="text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
-              Our Indoor Navigation App combines cutting-edge technologies like Bluetooth beacons, Wi-Fi positioning, 
-              and augmented reality to provide seamless navigation within buildings. Users can search for destinations, 
+            <h2 className="text-4xl font-bold text-white mb-8">Our Solution</h2>
+            <p className="text-lg text-white mb-12 max-w-3xl mx-auto">
+              Our Indoor Navigation App combines cutting-edge technologies like Bluetooth beacons, Wi-Fi positioning,
+              and augmented reality to provide seamless navigation within buildings. Users can search for destinations,
               receive turn-by-turn directions, and access real-time information about their surroundings.
             </p>
-            <div className="bg-white p-8 rounded-2xl shadow-xl max-w-md mx-auto">
-              <div className="bg-gray-200 h-64 rounded-lg flex items-center justify-center">
-                <span className="text-gray-500">Mobile App Mockup</span>
+            <div className="bg-gray-900 p-8 rounded-2xl shadow-xl max-w-md mx-auto">
+              <div className="bg-gray-800 h-64 rounded-lg flex items-center justify-center">
+                <span className="text-white">Mobile App Mockup</span>
               </div>
             </div>
           </motion.div>
@@ -153,13 +172,13 @@ function App() {
       </section>
 
       {/* Features */}
-      <section className="py-20 px-4 md:px-8">
+      <section id="features" className="py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             Key Features
           </motion.h2>
@@ -170,16 +189,16 @@ function App() {
               { icon: FaLayerGroup, title: "Multi-floor Navigation", desc: "Seamless floor transitions" },
               { icon: FaSearch, title: "Search Rooms/Stores", desc: "Quick destination lookup" }
             ].map((item, index) => (
-              <motion.div 
+              <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
               >
                 <item.icon className="text-4xl text-blue-500 mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{item.title}</h3>
-                <p className="text-gray-600">{item.desc}</p>
+                <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
+                <p className="text-white">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -187,13 +206,13 @@ function App() {
       </section>
 
       {/* System Architecture */}
-      <section className="py-20 px-4 md:px-8 bg-gray-50">
+      <section id="architecture" className="py-20 px-4 md:px-8 bg-black">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             System Architecture
           </motion.h2>
@@ -201,7 +220,7 @@ function App() {
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8 }}
-            className="bg-white p-8 rounded-2xl shadow-xl"
+            className="bg-gray-900 p-8 rounded-2xl shadow-xl"
           >
             <div className="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8">
               <div className="text-center">
@@ -237,13 +256,13 @@ function App() {
       </section>
 
       {/* Technology Stack */}
-      <section className="py-20 px-4 md:px-8">
+      <section id="technology" className="py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             Technology Stack
           </motion.h2>
@@ -260,10 +279,10 @@ function App() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
               >
                 <item.icon className="text-4xl text-blue-500 mb-2 mx-auto" />
-                <p className="font-semibold text-gray-800">{item.name}</p>
+                <p className="font-semibold text-white">{item.name}</p>
               </motion.div>
             ))}
           </div>
@@ -271,13 +290,13 @@ function App() {
       </section>
 
       {/* Use Cases */}
-      <section className="py-20 px-4 md:px-8 bg-gray-50">
+      <section id="usecases" className="py-20 px-4 md:px-8 bg-black">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             Use Cases
           </motion.h2>
@@ -288,16 +307,16 @@ function App() {
               { icon: FaShoppingCart, title: "Malls", desc: "Locate stores and services" },
               { icon: FaPlane, title: "Airports", desc: "Navigate terminals efficiently" }
             ].map((item, index) => (
-              <motion.div 
+              <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
               >
                 <item.icon className="text-4xl text-blue-500 mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{item.title}</h3>
-                <p className="text-gray-600">{item.desc}</p>
+                <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
+                <p className="text-white">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -305,13 +324,13 @@ function App() {
       </section>
 
       {/* Team */}
-      <section className="py-20 px-4 md:px-8">
+      <section id="team" className="py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl font-bold text-center text-gray-800 mb-12"
+            className="text-4xl font-bold text-center text-white mb-12"
           >
             Our Team
           </motion.h2>
@@ -327,13 +346,13 @@ function App() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
+                className="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 text-center"
               >
                 <div className="w-20 h-20 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-white text-2xl font-bold">{member.name[0]}</span>
                 </div>
-                <h3 className="text-xl font-semibold text-gray-800 mb-1">{member.name}</h3>
-                <p className="text-gray-600 text-sm mb-2">{member.id}</p>
+                <h3 className="text-xl font-semibold text-white mb-1">{member.name}</h3>
+                <p className="text-white text-sm mb-2">{member.id}</p>
                 <p className="text-blue-600 font-medium">{member.role}</p>
               </motion.div>
             ))}
@@ -342,7 +361,7 @@ function App() {
       </section>
 
       {/* Conclusion & Future Scope */}
-      <section className="py-20 px-4 md:px-8 bg-gradient-to-r from-blue-600 to-cyan-500 text-white">
+      <section id="future" className="py-20 px-4 md:px-8 bg-gradient-to-r from-blue-600 to-cyan-500 text-white">
         <div className="max-w-6xl mx-auto text-center">
           <motion.h2 
             initial={{ opacity: 0, y: 50 }}
